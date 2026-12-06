@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+
+# 运行时数据：数据库、秘钥文件 —— 一律不入库
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# 真实名单（含真实姓名与学号），永远不入库
+领取名单.csv
+
+# 环境变量
+.env
+.env.local
+
+# 打包与日志
+*.zip
+*.log
+.DS_Store
+
+# 截图（可能含真实名单）
+*.png
+
+# IDE
+.vs/
+.vscode/
+.idea/
